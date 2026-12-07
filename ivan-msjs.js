@@ -69,6 +69,7 @@ const mensajesAmigos = {
   Compa: "Eres de esas amistades que no sabes qué esperar, lleno de bondad, serenidad y muchas ganas de pelear, perdón la costumbre, nunca te dejes de las personas descerebradas que para ello cuentas conmigo, fierro a la bestia mi compa.",
   Amygocha: "Juegos, risas, consejos, experiencias compartidas y siempre mucha comunicación es lo que hoy me permite honrar tu presencia con total afecto, cariño y respeto por poder llamarte amiga, naaa amygocha sí!.",
   Amix: "Amiga mía, perdida y despistada pero con un corazón generoso de dicha y alegría, literalmente me saque la lotería al conocerte.",
+  Nanys: "Hay amistades que tardan años en construirse y otras que nacen con alma de viejas historias; la nuestra es de esas. Entre chismes certificados, bullying del bueno y esa sensibilidad que escondemos detrás de un carácter fuerte, he aprendido a valorar cada conversación contigo. Admiro tu belleza por dentro y por fuera, tu forma de ver la vida y esa complicidad tan natural que hace que todo se sienta genuino. Gracias por formar parte de ese grupo selecto de personas a quienes tengo el orgullo de llamar mis mejores amigos.",
   Cuñis: "Ex cuñada sí pero nunca en desconEXión, porque tu esencia es libre e inocente, tu alma frágil y aventurera llena de energía ante la vida y sus obstáculos.",
   Vida: "Sos la locura que complementa mi vida, una persona re grosa y cariñosa, cada experiencia con vos es algo fuera de lo común, sos la dosis correcta de irreverencia y comprensión; sos una capa che!.",
   Love: "Tu presencia me recuerda que la lealtad no es palabra sino constelación, que la madurez se nota en cada gesto y que tu magnetismo sobrio me envuelve como el morado que tanto te define. A tu lado la confianza no se pide, se siente, y yo la guardo como un pacto silencioso que me acompaña siempre.",
@@ -86,6 +87,7 @@ const coloresTitulo = {
   Compa: "#ff0000",
   Amygocha: "#ff6347",
   Amix: "#f08080",
+  Nanys: "#8A2BE2", // BlueViolet
   Cuñis: "#9370db",
   Vida: "#00bfff",
   Love: "#8A2BE2",
