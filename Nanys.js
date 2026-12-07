@@ -320,10 +320,11 @@ $(function () {
 $(function () {
 
   const GALLERY_IMAGES = [
-    'https://i.ibb.co/nMSdpTWb/Nanys.jpg',
-    'https://i.ibb.co/d4RVMHd8/Xat-Private-Nanys-Violet-GFX.gif',
-    'https://i.ibb.co/99xp4R1H/Xat-Private-Nanys-Motion-GFX.gif',
-    'https://i.ibb.co/3nZgdpc/Xat-Private-Nanys-Silver-GFX.gif'
+    'https://xatimg.com/image/rLHgz7sdWzrq.jpg',
+    'https://xatimg.com/image/bjRSYNYRqFgc.gif',
+    'https://xatimg.com/image/jnIQQrytFPEt.gif',
+    'https://xatimg.com/image/3X5PL0vnV5x4.gif',
+    'https://xatimg.com/image/YRHB8KXjSI7m.gif'
   ];
 
   const $gallery = $('#gallery');
